@@ -1,5 +1,7 @@
 # PPEditer
 
+> 🏠 [핸텍(HANDTECH) 홈페이지](https://handtech.co.kr/ko/#software) · [HANDTECH website](https://handtech.co.kr/#software)
+
 **Planning Proposal Editor** — PPTX 기획서 편집기
 
 [한국어](#한국어) | [English](#english)
